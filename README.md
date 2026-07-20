@@ -1,16 +1,65 @@
-## Hi there 👋
+# CodeVinci
 
-<!--
-**CodeVinci8/CodeVinci8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Привет! Я Никита — разработчик и автор личного технологического бренда **CodeVinci**.
 
-Here are some ideas to get you started:
+Создаю прикладные продукты, автоматизации, Telegram-ботов, AI-интеграции и веб-инструменты. Использую AI как инструмент разработки, но результат проверяю по реальным сценариям, тестам и техническим доказательствам.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Сейчас в фокусе
+
+### CodeVinci Orbit
+
+Интерактивная витрина CodeVinci и навигатор по проектам: орбита разработок, честные статусы, подтверждения и ограничения.
+
+**Статус:** MVP готовится к публикации.
+
+### Vinci AI Pilot
+
+AI-assisted система для сбора и структурирования открытых маркетинговых данных с использованием n8n, Telegram, Google Sheets и контролируемых внешних интеграций.
+
+**Статус:** MVP дорабатывается и готовится к публичной упаковке.
+
+### CodeVinci Inspector
+
+Evidence-first сервис для автоматизированной браузерной проверки сайтов: responsive screenshots, console и network errors, accessibility, технические проверки и понятные отчёты.
+
+**Статус:** начинается разработка первой версии.
+
+## Публичные проекты
+
+### [Smart Organizer](https://github.com/CodeVinci8/smart-organizer)
+
+Безопасный Python CLI для сортировки файлов по настраиваемым правилам с dry-run, логированием, тестами и CI.
+
+### [Attention Scaling Experiment](https://github.com/CodeVinci8/attention-scaling-experiment)
+
+Воспроизводимый эксперимент, объясняющий влияние масштабирования на scaled dot-product attention.
+
+### [Quiz Reward Bot](https://github.com/CodeVinci8/quiz-reward-bot)
+
+Персональный Telegram-бот с викториной, списками желаний, запланированными сообщениями и хранением данных.
+
+## Что я создаю
+
+- Telegram-ботов и Mini Apps;
+- автоматизации на Python, n8n и через API;
+- AI-функции для прикладных сценариев;
+- сайты и веб-интерфейсы;
+- интеграции между сервисами;
+- инструменты для диагностики и контроля качества;
+- развёртывание проектов на VPS, Docker и Linux.
+
+## Как я работаю
+
+1. Определяю задачу, ограничения и критерий готовности.
+2. Собираю ограниченную, но законченную первую версию.
+3. Проверяю ключевые сценарии и фиксирую доказательства.
+4. Честно указываю текущий статус и ограничения.
+5. Передаю понятный способ запуска и дальнейшей поддержки.
+
+## Технологии
+
+`Python` · `TypeScript` · `JavaScript` · `Astro` · `React` · `FastAPI` · `Telegram Bot API` · `n8n` · `REST API` · `Google Sheets` · `SQLite/PostgreSQL` · `Playwright` · `Docker` · `Linux/VPS` · `GitHub Actions`
+
+## Связаться
+
+Обсудить задачу и посмотреть актуальные услуги можно в профиле [CodeVinci на Kwork](https://kwork.ru/user/codevinci).
